@@ -1,6 +1,7 @@
-# Saro-2.7.0
-
 # Libreria SARO v2.7.0
+
+Libreria per Arduino UNO con comandi globali senza prefisso `saro.`.
+
 ## Esempi inclusi
 
 1. `1_TestRuote` — avanti, indietro, destra, sinistra, ferma.
